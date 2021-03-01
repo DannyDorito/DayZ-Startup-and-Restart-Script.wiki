@@ -1,5 +1,3 @@
-# Getting Started
-
 1. Download the latest release of this repository at:
    
    [DayZ-Startup-and-Restart-Script/Releases](https://github.com/DannyDorito/DayZ-Startup-and-Restart-Script/releases)
